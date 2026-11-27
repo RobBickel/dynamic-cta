@@ -1,12 +1,14 @@
 <?php
 /*
 Plugin Name: Dynamic CTA
-Plugin URI: http://BickelSandhuConsulting.com
-Description: Add some content to the bottom of each post.
-Version: 1.1
+Plugin URI: https://github.com/RobBickel/dynamic-cta
+Description: Adds a call-to-action button to the bottom of each post, linked per category, with spun wording; plus contact, feature and CTA sidebar widgets.
+Version: 1.2
 Author: Rob Bickel
-Author URI: http://BickelSandhuConsulting.com/portfolio/
-License: Commercial
+Author URI: https://github.com/RobBickel
+License: PolyForm-Noncommercial-1.0.0
+License URI: https://polyformproject.org/licenses/noncommercial/1.0.0
+Required Notice: Copyright Rob Bickel (https://github.com/RobBickel/dynamic-cta)
 */
 
 include("spintax.class.php");
@@ -34,7 +36,7 @@ if( !function_exists("DynamicCTA_bottom_of_every_post")){
 					$id = $links[$category->slug];
 					$spun = $spintax->spin("{Learn more about |Read more about | Inquire about } \"". $category->name."\"");
 
-					$button = '<br/><a style="border: 0;margin: 0;padding: 8px 12px;background: url(\'http://bickelsandhuconsulting.com/wp-content/themes/Karma/images/_global/global-sprite-gradients.png\') 0 -46px repeat-x;cursor: pointer;letter-spacing: 1px;text-transform: uppercase;color: #DDD;outline: none;border: 1px solid #000;display: block;width:100%;font-size: 1em;font-family: Lucida Sans Unicode,Lucida Grande,sans-serif;text-align:center;" href="'.get_permalink( $id ).'" rel="nofollow"><span>'.$spun.'</span></a>';
+					$button = '<br/><a style="border: 0;margin: 0;padding: 8px 12px;background: linear-gradient(#444, #111);cursor: pointer;letter-spacing: 1px;text-transform: uppercase;color: #DDD;outline: none;border: 1px solid #000;display: block;width:100%;font-size: 1em;font-family: Lucida Sans Unicode,Lucida Grande,sans-serif;text-align:center;" href="'.get_permalink( $id ).'" rel="nofollow"><span>'.$spun.'</span></a>';
 
 					$content .= $button; 
 				}
@@ -96,8 +98,6 @@ if( !function_exists("DynamicCTA_DeleteCron"))
 function wp_dynamiccta_register_settings() 
 {
 	register_setting( 'wp_dynamiccta_option_group', 'wp_dynamiccta_option_group' );
-	require_once ('wp_autoupdate.php');
-	new wp_auto_update ('1.2', 'http://bickelsandhuconsulting.com/update.php', plugin_basename(__FILE__));
 }
 
 function wp_dynamiccta_plugin_menu() 
