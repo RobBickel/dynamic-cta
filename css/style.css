@@ -1,0 +1,120 @@
+@charset "utf-8";
+/* CSS Document */
+
+@font-face {
+    font-family: 'BebasRegular';
+    src: url(../fonts/BEBAS___-webfont.eot);
+    src: url(../fonts/BEBAS___-webfont.eot?#iefix) format('embedded-opentype'),
+         url(../fonts/BEBAS___-webfont.woff) format('woff'),
+         url(../fonts/BEBAS___-webfont.ttf) format('truetype'),
+         url(../fonts/BEBAS___-webfont.svg#BebasRegular) format('svg');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+.sidebar-cta {
+	clear: both;
+	background: url('../images/sidebar-cta.png') no-repeat;
+	width: 244px;
+	height: 174px;
+	margin-top: 10px;
+}
+
+.contact-cta {
+background: url('../images/contact-cta-bg.png') no-repeat;
+width: 249px;
+height: 127px;
+margin-top: 10px;
+margin-left: -5px;
+}
+
+.feature-graphic
+{
+	background: url('../images/sidebar-cta-02.png') no-repeat;
+}
+.sidebar-cta h1 {
+	font-family: 'BebasRegular',Arial,Helvetica,sans-serif;
+	font-size: 18px;
+	font-weight: normal;
+	text-transform: uppercase;
+	color: #FFF;
+	margin: 0;
+	padding: 5px 0 10px 15px;
+	height: 39px;
+	line-height: 39px
+}
+
+.contact-cta h1 {
+font-size: 16px;
+font-weight: normal;
+text-transform: uppercase;
+color: #FFF;
+margin: 0;
+padding: 4px 0 0 12px;
+line-height: 20px;
+height: 20px;
+}
+
+.sidebar-cta a:hover {
+color: #FFF;
+text-decoration: underline;
+}
+
+.sidebar-cta a:link, .sidebar-cta a:visited {
+font-size: 11px;
+color: #FFF;
+text-decoration: none;
+text-transform: uppercase;
+}
+
+.sidebar-cta .sidebar-des {
+	font-size: 13px;
+	padding-left: 15px;
+	line-height: normal;
+	color: #011725;
+	height: 76px;
+}
+
+.feature-graphic .sidebar-des {
+	padding-right: 105px;
+}
+
+.contact-cta .sidebar-des {
+font-size: 12px;
+padding-left: 12px;
+color: #FFF;
+height: 65px;
+padding-right: 90px;
+}
+
+
+
+.sidebar-cta .sidebarfooter {
+	height: 39px;
+	line-height: 39px;
+	color: #FFF;
+	padding: 0 15px;
+	text-transform: uppercase;
+}
+
+.sidebarfooter {
+	font-family: 'BebasRegular',Arial,Helvetica,sans-serif;
+}
+
+.contact-cta .sidebarfooter a {
+font-size: 13px;
+}
+
+.sidebar-cta .sidebarfooter .sidebarfooter-left {
+	float: left;
+	text-align: left;
+}
+
+.sidebar-cta .sidebarfooter .sidebarfooter-right {
+	float: right;
+	text-align: right;
+	background: url('../images/arrow.png') no-repeat right;
+	padding-right: 16px;
+}
+
